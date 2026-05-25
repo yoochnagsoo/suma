@@ -8,10 +8,10 @@
 <title>제주도 성산 수마포구 실시간 CCTV</title>
 </head>
 <body>
-<link href="http://cctv.trendworld.kr/cctv/videojs/video-js.css" rel="stylesheet">
-<script src="http://cctv.trendworld.kr/cctv/videojs/video.js"></script>
-<script src="http://cctv.trendworld.kr/cctv/videojs/videojs-flash.js"></script>
-<script src="http://cctv.trendworld.kr/cctv/videojs/videojs-contrib-hls.js"></script>
+
+<script type="module" src="https://cdn.jsdelivr.net/npm/@videojs/html/cdn/video.js"></script>
+
+
 <script>
     var player = videojs('hlsPlayEx');
     player.play();
@@ -24,7 +24,6 @@
             <source src="http://211.34.191.215:1935/live/1-76.stream/playlist.m3u8" type="application/x-mpegURL">
         </video>
     </div>
-
 
     <div style="clear:both;"></div>
 </body>
